@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Open-source and open-data contributions: ready to file"
+abstract: "Data-quality and metadata issues found in public geodesy and Earth observation data and tools, with reproductions and draft reports."
+authors:
+  - family-names: Metry
+    given-names: Peter
+repository-code: "https://github.com/petermetry/geo-open-source-reports"
+url: "https://petermetry.github.io"
+version: 1.0.0
+date-released: 2026-12-03
+keywords:
+  - geodesy
+  - Earth observation
+  - open data
+  - data quality
